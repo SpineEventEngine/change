@@ -1,0 +1,20 @@
+$dokka.format:javadoc-v1
+$dokka.linkExtension:html
+$dokka.location:io.spine.change/BooleanChange.Builder///PointingToDeclaration/io/spine/change/BooleanChange.Builder.html
+$dokka.location:io.spine.change/BytesChange.Builder///PointingToDeclaration/io/spine/change/BytesChange.Builder.html
+$dokka.location:io.spine.change/DoubleChange.Builder///PointingToDeclaration/io/spine/change/DoubleChange.Builder.html
+$dokka.location:io.spine.change/Fixed32Change.Builder///PointingToDeclaration/io/spine/change/Fixed32Change.Builder.html
+$dokka.location:io.spine.change/Fixed64Change.Builder///PointingToDeclaration/io/spine/change/Fixed64Change.Builder.html
+$dokka.location:io.spine.change/FloatChange.Builder///PointingToDeclaration/io/spine/change/FloatChange.Builder.html
+$dokka.location:io.spine.change/Int32Change.Builder///PointingToDeclaration/io/spine/change/Int32Change.Builder.html
+$dokka.location:io.spine.change/Int64Change.Builder///PointingToDeclaration/io/spine/change/Int64Change.Builder.html
+$dokka.location:io.spine.change/SInt32Change.Builder///PointingToDeclaration/io/spine/change/SInt32Change.Builder.html
+$dokka.location:io.spine.change/SInt64Change.Builder///PointingToDeclaration/io/spine/change/SInt64Change.Builder.html
+$dokka.location:io.spine.change/Sfixed32Change.Builder///PointingToDeclaration/io/spine/change/Sfixed32Change.Builder.html
+$dokka.location:io.spine.change/Sfixed64Change.Builder///PointingToDeclaration/io/spine/change/Sfixed64Change.Builder.html
+$dokka.location:io.spine.change/StringChange.Builder///PointingToDeclaration/io/spine/change/StringChange.Builder.html
+$dokka.location:io.spine.change/TimestampChange.Builder///PointingToDeclaration/io/spine/change/TimestampChange.Builder.html
+$dokka.location:io.spine.change/UInt32Change.Builder///PointingToDeclaration/io/spine/change/UInt32Change.Builder.html
+$dokka.location:io.spine.change/UInt64Change.Builder///PointingToDeclaration/io/spine/change/UInt64Change.Builder.html
+$dokka.location:io.spine.change/ValueMismatch.Builder///PointingToDeclaration/io/spine/change/ValueMismatch.Builder.html
+io.spine.change

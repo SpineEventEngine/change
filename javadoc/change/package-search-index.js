@@ -1,0 +1,1 @@
+var packageSearchIndex = [{"l":"io.spine.change","url":"io/spine/change/package-summary.html"}, {"l":"All packages","url":"index.html"}]
